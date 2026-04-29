@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body class="container mx-auto w-4/5 ">
+
+
+   <form class="border border-teal-500 p-6  m-2 w-3/4   bg-green-100  space-y-4  ">
+
+            <h1 class="text-3xl text-teal-600 font-bold my-2 mb-3">Gastos de la casa</h1>
+
+            <p class="  font-bold mb-2">Todo lo que viene del HTML es un string (texto) y hay que convertirlo</p>
+
+            <div class="flex flex-row" >
+
+                <label class= "text-right pr-8 flex-1  ">Tu nombre: </label> 
+
+                <input class="border border-teal-500 rounded-md   text-teal-600 font-bold flex-2  "  type="text" id="nombre" placeholder="Escribe tu nombre de pila">
+            
+            </div>
+
+            <div  class="flex flex-row gap-4"  >
+
+                <label class=" text-right pr-8 flex-1">  Apellido(s): </label>
+
+                <input class="  border border-teal-500  flex-2 rounded-md   text-teal-600 font-bold " type="text" id="apellido" placeholder="Indica tu(s) apellido(s)">
+
+            </div> 
+
+            <fieldset class=" border border-teal-500 pr-2 mb-4  space-y-4  pb-4 "  >
+
+                <legend class="px-2 bg-teal-700 text-white my-2  pr-8">Gastos fijos</legend>
+
+            <div class="flex flex-rom " >
+
+                <label class="text-right flex-1 pr-8">Internet: </label>
+                <input class=" border border-teal-500   rounded-md   font-bold text-teal-600 flex-2 text-left" type="number" id="gastos" placeholder="43">
+            </div>
+            
+            <div  class="flex flex-row " >
+
+                <label class=" text-right flex-1 pr-8">Luz: </label>
+                <input class="  border border-teal-500 flex-2 rounded-md " type="number" id="luz">
+             </div>
+
+             <div  class="flex  flex-row"  > 
+
+                <label class=" text-right flex-1 pr-8" >Agua: </label>
+                <input class="   border border-teal-500  flex-2 rounded-md " type="number" id="agua">
+             </div>  
+             
+             <div  class="flex flex-row" >
+
+                <label class="text-right flex-1 pr-8"  >Gas: </label>
+                 <input class=" border border-teal-500  flex-2 rounded-md"  type="number" id="gas">
+             </div>
+
+             <div class="flex flex-row "  > 
+
+                <label class=" text-right flex-1 pr-8 ">Alquiler: </label>
+                <input class="  border border-teal-500 flex-2 rounded-md "  type="number" id="alquiler">
+             </div>    
+
+            </fieldset>
+
+            <button class="py2 px-4 rounded-md w-fit ml-10 border-2   border-teal-700  text-teal-600 font-bold "  type="button"  onclick="calcular()">Calcular Gastos</button>
+            <p id="totalGastos" class="flex flex-row border border-teal-500">&nbsp;</p>
+
+   </form>
+
+    
+</body>
+</html>
